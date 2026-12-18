@@ -85,7 +85,12 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=SabonaWaktole&theme=radical&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SabonaWaktole&layout=compact&langs_count=8&theme=radical&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SabonaWaktole&show_icons=true&count_private=true&include_all_commits=true&theme=radical&hide_border=true" />
+</p>
+
+<p align="center">
+  <img height="170" src="https://streak-stats.demolab.com/?user=SabonaWaktole&theme=radical&hide_border=true" />
 </p>
 
 ---

@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F76C6C&center=true&vCenter=true&random=false&width=500&lines=Hello%2C+I'm+Sabona+Waktole;Software+Engineer+%26+Competitive+Programmer" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F76C6C&center=true&vCenter=true&random=false&width=500&lines=Hello%2C+I'm+Sabona+Tafese;Software+Engineer+%26+Competitive+Programmer" />
 </h1>
 
 <p align="center">
